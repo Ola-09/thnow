@@ -3,7 +3,7 @@ import os
 
 app = Flask(__name__)
 
-@app.route('/command', methods=['GET'])
+@app.route('/screenshot', methods=['GET'])
 def command():
     # Change this to 'screenshot', 'location', or '' to simulate commands
     return 'screenshot'  # or 'location' or ''
